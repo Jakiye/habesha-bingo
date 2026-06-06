@@ -1,0 +1,6 @@
+{
+  "name": "Habesha Bingo",
+  "description": "የኢትዮጵያ ምርጥ የቢንጎ መድረክ - An interactive Ethiopian-themed Bento Grid Bingo platform featuring digital calling, auto-daubing modes, and live chats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
